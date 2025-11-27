@@ -1,0 +1,5 @@
+{
+  "name": "SyncNet",
+  "description": "SyncNet is an interactive dashboard that helps users analyze the emotional tone in text data such as customer reviews or social media posts using Gemini.",
+  "requestFramePermissions": []
+}
